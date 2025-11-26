@@ -8,6 +8,7 @@ add_subdirectory(FTXUI)
 add_executable(app 
     main.cpp 
     diagnostico/diagnostico.cpp 
+    bateria/bateria.cpp    
 )
 
 target_link_libraries(app
